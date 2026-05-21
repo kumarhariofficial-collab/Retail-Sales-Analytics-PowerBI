@@ -3,15 +3,12 @@
 Developed an interactive Retail Sales Analytics Dashboard using Power BI to analyze sales trends, customer behavior, and product profitability. Implemented DAX measures, Power Query transformations, KPI tracking, and dynamic visualizations to generate actionable business insights.
 
 
-
 \# Retail Sales Analytics Dashboard using Power BI
-
 
 
 \## Project Overview
 
 This project analyzes retail sales performance, customer behavior, and product profitability using Power BI.
-
 
 
 \## Objectives
@@ -27,7 +24,6 @@ This project analyzes retail sales performance, customer behavior, and product p
 \- Generate business insights
 
 
-
 \## Tools Used
 
 \- Power BI
@@ -39,7 +35,6 @@ This project analyzes retail sales performance, customer behavior, and product p
 \- Excel/CSV
 
 \- GitHub
-
 
 
 \## Dashboard Features
@@ -55,7 +50,6 @@ This project analyzes retail sales performance, customer behavior, and product p
 \- Product Performance
 
 
-
 \## Key Insights
 
 \- Technology category generated highest profit.
@@ -65,28 +59,23 @@ This project analyzes retail sales performance, customer behavior, and product p
 \- Heavy discounts impacted profitability negatively.
 
 
-
 \## Files Included
 
-\- PBIX dashboard file
+\- PBIX dashboard file (https://github.com/kumarhariofficial-collab/Retail-Sales-Analytics-PowerBI/blob/main/Sales_analytics_dashboard.pbix)
 
-\- Dataset
+\- Dataset (https://github.com/kumarhariofficial-collab/Retail-Sales-Analytics-PowerBI/blob/main/Superstore_Dataset.xlsx)
 
-\- Dashboard screenshots
+\- Dashboard screenshots 
 
-\- Insights documentation
-
-
-
-\## Dashboard Preview
+\- Insights documentation (https://github.com/kumarhariofficial-collab/Retail-Sales-Analytics-PowerBI/blob/main/Sales_analytics_dashboard.pdf)
 
 
+\## Dashboard Preview (https://github.com/kumarhariofficial-collab/Retail-Sales-Analytics-PowerBI/blob/main/superstore_dashboard.html)
 
-!\[Dashboard](Images/dashboard1.png)
 
+!\[Dashboard](https://github.com/kumarhariofficial-collab/Retail-Sales-Analytics-PowerBI/blob/main/Image%201.png)
 
 
 ## 🙋 Author
 
 Made by **\[Hari]** · [LinkedIn](https://www.linkedin.com/in/hari-kumar-p-46a5ab142/) · [GitHub](https://github.com/kumarhariofficial-collab)
-
